@@ -6,7 +6,7 @@
   <br>
 
 
-[![Rankistan rank badge](https://img.shields.io/endpoint?url=https%3A%2F%2Frankistan-summary-api.academics-ali.workers.dev%2Fapi%2Fbadge%2FAbdul-Rasheed-Talal&style=for-the-badge)](https://rankistan.dev/#Abdul-Rasheed-Talal)
+[![Rankistan rank badge](https://img.shields.io/endpoint?url=https%3A%2F%2Frankistan-summary-api.academics-ali.workers.dev%2Fapi%2Fbadge%2FAbdul-Rasheed-Talal&style=flat)](https://rankistan.dev/#Abdul-Rasheed-Talal)
     
   <p>  
     <a href="https://abdulrasheedtalal.netlify.app">
