@@ -1,90 +1,30 @@
-<div align="center">
-  <h1>Hi there, I'm <a href="https://abdulrasheedtalal.netlify.app" target="_blank">M. Abdul-Rasheed Talal</a> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"></h1>
-  
-  <h3>MERN Developer | DAE CIT Student | Open Source Enthusiast</h3>
-  <img src="https://komarev.com/ghpvc/?username=Abdul-Rasheed-Talal&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" alt="Profile Views)" alt="Description">
-  <br>
+# Abdul Rasheed Talal
 
+**Co-founder & CEO, [Bytellia](https://bytellia.com)** · Full-stack developer · Bhakkar, Pakistan
 
-[![Rankistan rank badge](https://img.shields.io/endpoint?url=https%3A%2F%2Frankistan-summary-api.academics-ali.workers.dev%2Fapi%2Fbadge%2FAbdul-Rasheed-Talal&style=for-the-badge)](https://rankistan.dev/#Abdul-Rasheed-Talal)
-    
-  <p>  
-    <a href="https://abdulrasheedtalal.netlify.app">
-      <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-2ea44f?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
-    </a>
-    <a href="https://www.linkedin.com/in/abdulrasheedtalal/">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:mabdulrasheedtalal@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-  </p>
+I build small tools, made properly — products with real users, honest numbers, and design that holds up in light and dark.
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&center=true&width=520&height=50&color=00C2FF&lines=Building+Scalable+Web+Solutions;Crafting+Digital+Experiences;Always+Learning+%26+Creating;Let's+Build+Something+Amazing!" alt="Typing SVG" />
+**Portfolio:** [abdulrasheedtalal.bytellia.com](https://abdulrasheedtalal.bytellia.com)
 
+## Currently building
 
-</div>
-<br/>
+- **[Bytellia](https://bytellia.com)** — software company from Bhakkar: web, mobile, UI/UX, AI products. Four co-founders, public pricing, daily engineering blog.
+- **[QuickCards](https://quickcards.bytellia.com)** — free card maker, 600+ templates across 34 occasions, built for search traffic and seasonal peaks.
+- **[Web PDF](https://pdf.bytellia.com)** — private, client-side PDF tools. Files never leave the browser.
+- **MediCore** — final-year hospital management system, spec-first in modules: auth/RBAC, patients, appointments, encounters, laboratory, prescriptions, billing. 536 backend + 426 frontend + 11 E2E tests.
 
-## 👨‍💻 About Me
+## Stack
 
-I am a **CIT student** with a strong foundation in web development and programming. I build **dynamic, responsive web applications** using **HTML, CSS, JavaScript, and Bootstrap , React.js , node js , express js , mongodb , ODM like mongoose**, along with console-based systems in **C++**. I am passionate about solving problems and continuously learning new technologies to create meaningful digital solutions.
+React · Next.js · Astro · TypeScript · Node.js · Express · Python · Django · PostgreSQL · MySQL · Tailwind CSS · Cloudflare
 
-- ☕ **Tea Enthusiast** | 🥋 **Problem Solver** | 🐧 **Open Source Learner**
-- 🔭 **Currently working on**: Advanced React.js projects
-- 🌱 **Currently learning**: MERN Stack (MongoDB, Express, React, Node)
-- 🤝 **Open to**: Internships and freelance web development projects
+## Education
 
-<br/>
+DAE Computer Information Technology, Government College of Technology Bhakkar (2024–2027) — currently in 3rd year.
 
-## 🛠️ Technical Skills
+- 2nd year: **1st position in CIT and overall 1st position, PBTE** — 2,354/2,400 (98.08%)
+- 1st year: 2nd position, PBTE — 1,174/1,200 (97%)
+- Matric (Science), Govt. Model High School Bhakkar: 1,147/1,200 (95%)
 
-<div align="center">
+## Elsewhere
 
-| **Frontend** | **Backend & DB** | **Tools & Platforms** |
-|:---:|:---:|:---:|
-| ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) <br> ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) <br> ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) <br> ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white) <br> ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) | ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) <br> ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) <br> ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) <br> ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) <br> ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) <br> ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) |
-
-</div>
-
-<br/>
-
-## 🚀 Featured Projects
-
-| Project | Description | Tech Stack | Links |
-| :--- | :--- | :--- | :---: |
-| **GCT Bhakkar Website** | A dynamic and responsive website for Government College of Technology Bhakkar with interactive UI behaviors. | ![HTML](https://img.shields.io/badge/-HTML-E34F26) ![CSS](https://img.shields.io/badge/-CSS-1572B6) ![JS](https://img.shields.io/badge/-JS-F7DF1E) | [🔴 Live](https://gctbhakkar.netlify.app) <br> [💻 Code](https://github.com/Abdul-Rasheed-Talal/gct-bhakkar) |
-| **Spotify Clone** | Music player with dynamic album loading, local storage integration, and custom audio controls. | ![HTML](https://img.shields.io/badge/-HTML-E34F26) ![CSS](https://img.shields.io/badge/-CSS-1572B6) ![JS](https://img.shields.io/badge/-JS-F7DF1E) | [🔴 Live](https://spotify-frontend-project.netlify.app/) <br> [💻 Code](https://github.com/Abdul-Rasheed-Talal/spotify-clone) |
-| **Bank Management** | Console-based banking system featuring account creation, transactions, and secure data handling using OOP. | ![C++](https://img.shields.io/badge/-C++-00599C) ![OOP](https://img.shields.io/badge/-OOP-black) | [💻 Code](https://github.com/Abdul-Rasheed-Talal/BankMgmSystem) |
-
-<br/>
-
-## 🎓 Education
-
-- 🏛️ **DAE CIT (Information Technology)** | *Govt. College of Technology, Bhakkar* (2024 - Present)
-  - Achieved **2nd Position** in PBTE Board (1st Year) with **97%** marks.
-  
-- 🏫 **Matriculation (Science)** | *Govt. Model High School, Bhakkar* (2022 - 2024)
-  - Achieved **95%** marks.
-
-
-## 🌐 Let's Connect
-
-<div align="center">
-  <a href="https://www.instagram.com/m.abdul_rasheed_talal/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://www.facebook.com/m.abdulrasheed.talal/">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-  <a href="https://x.com/talal_1592007">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X/Twitter" />
-  </a>
-</div>
-
-<div align="center">
-  <br>
-  <i>"Code is like humor. When you have to explain it, it's bad."</i>
-  <br>
-  <br>
-</div>
+[Bytellia](https://bytellia.com) · [LinkedIn](https://www.linkedin.com/in/abdulrasheedtalal/) · [hello@bytellia.com](mailto:hello@bytellia.com) · [@bytelliahq](https://www.instagram.com/bytelliahq)
