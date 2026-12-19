@@ -14,6 +14,7 @@ I build small tools, made properly — products with real users, honest numbers,
 - **[DevXFlow](https://devxflow.vercel.app)** — AI-powered project management platform for software teams, built during my MERN internship at Zynvex Solutions. [Source](https://github.com/Abdul-Rasheed-Talal/devflow)
 - **[Dev Credentials](https://devcredentials.netlify.app)** — zero-knowledge encrypted credential/password manager suite. [Source](https://github.com/Abdul-Rasheed-Talal/credentials_manager)
 - **MediCore** — final-year hospital management system, spec-first in modules: auth/RBAC, patients, appointments, encounters, laboratory, prescriptions, billing. 536 backend + 426 frontend + 11 E2E tests.
+- **[Face Recognition Attendance System](https://github.com/Abdul-Rasheed-Talal/face_recognition_attendance_system)** — second final-year project: face-recognition attendance with FastAPI, React/TypeScript, and OpenCV YuNet/SFace.
 
 ## Experience
 
@@ -24,7 +25,7 @@ I build small tools, made properly — products with real users, honest numbers,
 
 ## Stack
 
-React · Next.js · Astro · TypeScript · Node.js · Express · Python · Django · PostgreSQL · MySQL · Tailwind CSS · Cloudflare
+React · Next.js · Astro · TypeScript · Flutter · Dart · Node.js · Express · Python · Django · PostgreSQL · MySQL · Tailwind CSS · Cloudflare
 
 ## Education
 
